@@ -59,9 +59,9 @@ My [personal website](https://manastalukdar.github.io/) has more details on my p
 ### WakaTime
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C464%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C468%20hrs%2014%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-851%20hrs%204%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-854%20hrs%2049%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-47.46%20million%20lines%20of%20code-blue?style=flat)
 
@@ -90,48 +90,48 @@ Sunday                   18790 commits       ████░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 21 hrs 42 mins      ███████████░░░░░░░░░░░░░░   43.52 % 
-Python                   16 hrs 14 mins      ████████░░░░░░░░░░░░░░░░░   32.57 % 
-Bash                     3 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   06.01 % 
-Other                    2 hrs 13 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-HTML                     2 hrs 3 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.12 % 
+Markdown                 18 hrs 32 mins      ███████████░░░░░░░░░░░░░░   42.99 % 
+Python                   12 hrs 57 mins      ████████░░░░░░░░░░░░░░░░░   30.07 % 
+Bash                     2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.90 % 
+Other                    2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+HTML                     1 hr 59 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
 
 🔥 Editors: 
-Claude Code              45 hrs 36 mins      ███████████████████████░░   91.45 % 
-VS Code                  4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
-Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+Claude Code              39 hrs 4 mins       ███████████████████████░░   90.65 % 
+VS Code                  4 hrs               ██░░░░░░░░░░░░░░░░░░░░░░░   09.29 % 
+Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
 
 💻 Operating System: 
-Linux                    49 hrs 52 mins      █████████████████████████   100.00 % 
+Linux                    43 hrs 6 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 47 hrs 53 mins (96.03%)
+⏱ AI Coding Time: 41 hrs 13 mins (95.63%)
 
-✍️ 68,010 lines written by AI, 214 lines written by hand (99.69% AI-written)
+✍️ 54,779 lines written by AI, 193 lines written by hand (99.65% AI-written)
 
-🔤 34,104,911 Input Tokens, 5,308,852 Output Tokens
+🔤 29,169,169 Input Tokens, 4,364,662 Output Tokens
 
-💵 $475.66 Estimated AI Cost This Week
+💵 $412.32 Estimated AI Cost This Week
 
-🧠 65 AI Sessions, 592 AI Prompts
+🧠 63 AI Sessions, 534 AI Prompts
 
-Sonnet                   38,167 lines        █████████████░░░░░░░░░░░░   51.93 % 
-Opus                     35,329 lines        ████████████░░░░░░░░░░░░░   48.07 % 
+Opus                     30,690 lines        █████████████░░░░░░░░░░░░   51.07 % 
+Sonnet                   29,407 lines        ████████████░░░░░░░░░░░░░   48.93 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.69% of written lines came from AI
-📚 Verbose Prompter — average 2,133 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
-🚀 High AI Trust — 0.34% of changed lines were hand-edited
+🤖 AI-Driven — 99.65% of written lines came from AI
+📚 Verbose Prompter — average 1,900 characters per prompt
+🔁 Iterative Prompter — average 8 prompts per session
+🚀 High AI Trust — 0.37% of changed lines were hand-edited
 ```
 
 
- Last Updated on 26/11/2026 06:19:41 UTC
+ Last Updated on 27/11/2026 06:16:56 UTC
 <!--END_SECTION:waka-->
 
 ---
