@@ -44,12 +44,13 @@ My [personal website](https://manastalukdar.github.io/) has more details on my p
 
 ### Most Used Languages
 
-- Java
+- Rust
 - Python
+- Java
+- TypeScript
 - JavaScript
 - C#
 - Vue
-- TypeScript
 - Go
 
 <!--
